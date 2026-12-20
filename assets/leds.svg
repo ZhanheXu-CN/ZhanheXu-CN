@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" role="img" aria-labelledby="title">
+  <title id="title">Eight LEDs respond to three words. One lights one LED, up lights all eight, down turns them all off.</title>
+  <style>
+   text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;text-anchor:middle;font-size:18px;fill:#343a40}
+   @media (max-width: 560px){text{font-size:26px}circle{r:7.6px}}
+  </style>
+  <rect width="840" height="92" rx="4" fill="#f6f7f8"/>
+  <path d="M280 16V76M560 16V76" stroke="#d9dee3"/>
+  <g transform="translate(0 0)"><text x="140" y="32">one</text><circle cx="63" cy="64" r="6" fill="#d1d5d9"/><circle cx="85" cy="64" r="6" fill="#d1d5d9"/><circle cx="107" cy="64" r="6" fill="#d1d5d9"/><circle cx="129" cy="64" r="6" fill="#d1d5d9"/><circle cx="151" cy="64" r="6" fill="#d1d5d9"/><circle cx="173" cy="64" r="6" fill="#d1d5d9"/><circle cx="195" cy="64" r="6" fill="#d1d5d9"/><circle cx="217" cy="64" r="6" fill="#e52c23"/></g>
+  <g transform="translate(280 0)"><text x="140" y="32">up</text><circle cx="63" cy="64" r="6" fill="#e52c23"/><circle cx="85" cy="64" r="6" fill="#e52c23"/><circle cx="107" cy="64" r="6" fill="#e52c23"/><circle cx="129" cy="64" r="6" fill="#e52c23"/><circle cx="151" cy="64" r="6" fill="#e52c23"/><circle cx="173" cy="64" r="6" fill="#e52c23"/><circle cx="195" cy="64" r="6" fill="#e52c23"/><circle cx="217" cy="64" r="6" fill="#e52c23"/></g>
+  <g transform="translate(560 0)"><text x="140" y="32">down</text><circle cx="63" cy="64" r="6" fill="#d1d5d9"/><circle cx="85" cy="64" r="6" fill="#d1d5d9"/><circle cx="107" cy="64" r="6" fill="#d1d5d9"/><circle cx="129" cy="64" r="6" fill="#d1d5d9"/><circle cx="151" cy="64" r="6" fill="#d1d5d9"/><circle cx="173" cy="64" r="6" fill="#d1d5d9"/><circle cx="195" cy="64" r="6" fill="#d1d5d9"/><circle cx="217" cy="64" r="6" fill="#d1d5d9"/></g>
+</svg>
